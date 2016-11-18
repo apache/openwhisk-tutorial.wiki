@@ -1,1 +1,1 @@
-# 1. Welcome to the openwhisk-tutorial repo!
+1. Welcome to the openwhisk-tutorial repo!
