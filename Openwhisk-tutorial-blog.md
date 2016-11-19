@@ -14,4 +14,13 @@ In the background, the website used the Python Django framework, which provided 
 
 
 ## HTML/JavaScript/CoffeeScript.
-Detailed Descriptions here.
+The tutorial steps and cli interpreters could be edited by changing the corresponding coffee scripts.
+Then compile the changed the coffee scripts to JavaScripts. The script controlled the steps is the steps.coffee.
+The terminal.coffee controlled the cli interpreter, for more details about coffee scripts, you could visit here
+[coffee script](http://coffeescript.org/) 
+
+In the front-end, the website used the jQuery framework to make changing and controlling the HTML elements more
+conveniently for developers. You could reference the jQuery web site for more details.
+[jQuery](jquery.com)
+
+So that's it, take a coffee, have fun!
